@@ -1,0 +1,1 @@
+Recibir información ciudadana de forma estructurada es vital porque permite a las plataformas procesar datos masivamente, identificar patrones en tiempo real y automatizar respuestas. Esto evita el trabajo manual de revisar reportes aislados y optimiza la toma de decisiones para mejorar servicios públicos.
